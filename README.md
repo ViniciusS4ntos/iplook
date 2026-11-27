@@ -1,5 +1,7 @@
 # iplook
 
+[PT-BR](README-pt-br.md)
+
 A simple, zero-dependency Python CLI tool to resolve IP addresses from a URL or domain name.
 
 ## Installation

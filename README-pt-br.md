@@ -1,5 +1,7 @@
 # iplook
 
+[EN](README.md)
+
 Ferramenta CLI simples em Python, sem dependências externas, para descobrir endereços IP a partir de uma URL ou domínio.
 
 ## Instalação
